@@ -69,35 +69,36 @@
 40. **[Recon-ng](https://github.com/lanmaster53/recon-ng)** - OSINT framework.
 41. **[theHarvester](https://github.com/laramies/theHarvester)** - Gathers emails and subdomains.
 42. **[Amass](https://github.com/owasp-amass/amass)** - Subdomain enumeration and mapping.
+43. **[UserSearch](https://usersearch.com/)** - Review your digital footprint through username, email and phone research with premium data sources integrated in one platform. Some username searches need no account; full access requires an account and premium data is paid. Verify matches before attributing them to yourself.
 
 ---
 
 ### **File Encryption and Protection**
-43. **[VeraCrypt](https://www.veracrypt.fr/)** - Encrypts disks and files.
-44. **[Cryptomator](https://cryptomator.org/)** - Encrypts files stored in the cloud.
-45. **[AxCrypt](https://www.axcrypt.net/)** - Tool for securing individual files.
-46. **[BitLocker](https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)** - Built-in Windows encryption.
+44. **[VeraCrypt](https://www.veracrypt.fr/)** - Encrypts disks and files.
+45. **[Cryptomator](https://cryptomator.org/)** - Encrypts files stored in the cloud.
+46. **[AxCrypt](https://www.axcrypt.net/)** - Tool for securing individual files.
+47. **[BitLocker](https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)** - Built-in Windows encryption.
 
 ---
 
 ### **Data Cleaning and Management**
-47. **[CCleaner](https://www.ccleaner.com/)** - Removes temporary files and digital traces.
-48. **[BleachBit](https://www.bleachbit.org/)** - Securely cleans data from systems.
-49. **[Privacy Eraser](https://www.cybertronsoft.com/products/privacy-eraser/)** - Deletes browsing traces.
-50. **[Glary Utilities](https://www.glarysoft.com/)** - System optimization and cleaning.
+48. **[CCleaner](https://www.ccleaner.com/)** - Removes temporary files and digital traces.
+49. **[BleachBit](https://www.bleachbit.org/)** - Securely cleans data from systems.
+50. **[Privacy Eraser](https://www.cybertronsoft.com/products/privacy-eraser/)** - Deletes browsing traces.
+51. **[Glary Utilities](https://www.glarysoft.com/)** - System optimization and cleaning.
 
 ---
 
 ### **Security Automation**
-51. **[Zapier](https://zapier.com/)** - Automates processes, including breach notifications.
-52. **[IFTTT](https://ifttt.com/)** - Creates custom alerts for exposure monitoring.
-53. **[Cronycle](https://www.cronycle.com/)** - Gathers and monitors content about leaks.
+52. **[Zapier](https://zapier.com/)** - Automates processes, including breach notifications.
+53. **[IFTTT](https://ifttt.com/)** - Creates custom alerts for exposure monitoring.
+54. **[Cronycle](https://www.cronycle.com/)** - Gathers and monitors content about leaks.
 
 ---
 
 ### **Other Useful Tools**
-54. **[CleverFiles Disk Drill](https://www.cleverfiles.com/)** - Data recovery tool.
-55. **[Snopes](https://www.snopes.com/)** - Verifies rumors and fake news.
-56. **[Pipl](https://pipl.com/)** - Advanced personal information search tool.
-57. **[RescueTime](https://www.rescuetime.com/)** - Monitors and manages device usage.
-58. **[Hootsuite](https://hootsuite.com/)** - Social media management tool.
+55. **[CleverFiles Disk Drill](https://www.cleverfiles.com/)** - Data recovery tool.
+56. **[Snopes](https://www.snopes.com/)** - Verifies rumors and fake news.
+57. **[Pipl](https://pipl.com/)** - Advanced personal information search tool.
+58. **[RescueTime](https://www.rescuetime.com/)** - Monitors and manages device usage.
+59. **[Hootsuite](https://hootsuite.com/)** - Social media management tool.

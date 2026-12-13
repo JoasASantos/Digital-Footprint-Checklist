@@ -69,35 +69,36 @@
 40. **[Recon-ng](https://github.com/lanmaster53/recon-ng)** - Framework de OSINT.
 41. **[theHarvester](https://github.com/laramies/theHarvester)** - Coleta de e-mails e subdomínios.
 42. **[Amass](https://github.com/owasp-amass/amass)** - Mapeamento de subdomínios.
+43. **[UserSearch](https://usersearch.com/)** - Revise sua pegada digital por meio de pesquisas de nomes de usuário, e-mails e telefones, com fontes de dados premium integradas em uma plataforma. Algumas pesquisas de usuários dispensam cadastro; o acesso completo exige conta e os dados premium são pagos. Verifique as correspondências antes de atribuí-las a você.
 
 ---
 
 ### **Criptografia e Proteção de Arquivos**
-43. **[VeraCrypt](https://www.veracrypt.fr/)** - Criptografia de discos e arquivos.
-44. **[Cryptomator](https://cryptomator.org/)** - Criptografa arquivos na nuvem.
-45. **[AxCrypt](https://www.axcrypt.net/)** - Ferramenta para proteger arquivos individuais.
-46. **[BitLocker](https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)** - Criptografia integrada ao Windows.
+44. **[VeraCrypt](https://www.veracrypt.fr/)** - Criptografia de discos e arquivos.
+45. **[Cryptomator](https://cryptomator.org/)** - Criptografa arquivos na nuvem.
+46. **[AxCrypt](https://www.axcrypt.net/)** - Ferramenta para proteger arquivos individuais.
+47. **[BitLocker](https://learn.microsoft.com/en-us/windows/security/information-protection/bitlocker/bitlocker-overview)** - Criptografia integrada ao Windows.
 
 ---
 
 ### **Limpeza e Gerenciamento de Dados**
-47. **[CCleaner](https://www.ccleaner.com/)** - Remove arquivos temporários e rastros digitais.
-48. **[BleachBit](https://www.bleachbit.org/)** - Limpeza segura de dados em sistemas.
-49. **[Privacy Eraser](https://www.cybertronsoft.com/products/privacy-eraser/)** - Apaga rastros de navegação.
-50. **[Glary Utilities](https://www.glarysoft.com/)** - Otimização e limpeza do sistema.
+48. **[CCleaner](https://www.ccleaner.com/)** - Remove arquivos temporários e rastros digitais.
+49. **[BleachBit](https://www.bleachbit.org/)** - Limpeza segura de dados em sistemas.
+50. **[Privacy Eraser](https://www.cybertronsoft.com/products/privacy-eraser/)** - Apaga rastros de navegação.
+51. **[Glary Utilities](https://www.glarysoft.com/)** - Otimização e limpeza do sistema.
 
 ---
 
 ### **Automação de Segurança**
-51. **[Zapier](https://zapier.com/)** - Automação de processos, incluindo notificações de vazamentos.
-52. **[IFTTT](https://ifttt.com/)** - Cria alertas personalizados para monitorar exposições.
-53. **[Cronycle](https://www.cronycle.com/)** - Coleta e monitora conteúdo sobre vazamentos.
+52. **[Zapier](https://zapier.com/)** - Automação de processos, incluindo notificações de vazamentos.
+53. **[IFTTT](https://ifttt.com/)** - Cria alertas personalizados para monitorar exposições.
+54. **[Cronycle](https://www.cronycle.com/)** - Coleta e monitora conteúdo sobre vazamentos.
 
 ---
 
 ### **Outras Ferramentas Úteis**
-54. **[CleverFiles Disk Drill](https://www.cleverfiles.com/)** - Recuperação de dados de dispositivos.
-55. **[Snopes](https://www.snopes.com/)** - Verificação de rumores e notícias falsas.
-56. **[Pipl](https://pipl.com/)** - Pesquisa informações pessoais avançadas.
-57. **[RescueTime](https://www.rescuetime.com/)** - Monitora e gerencia uso de dispositivos.
-58. **[Hootsuite](https://hootsuite.com/)** - Gerenciamento de redes sociais.
+55. **[CleverFiles Disk Drill](https://www.cleverfiles.com/)** - Recuperação de dados de dispositivos.
+56. **[Snopes](https://www.snopes.com/)** - Verificação de rumores e notícias falsas.
+57. **[Pipl](https://pipl.com/)** - Pesquisa informações pessoais avançadas.
+58. **[RescueTime](https://www.rescuetime.com/)** - Monitora e gerencia uso de dispositivos.
+59. **[Hootsuite](https://hootsuite.com/)** - Gerenciamento de redes sociais.
